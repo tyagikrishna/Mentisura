@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Secrets & Cloud Keys
+.env
+.env.local
+.env.*.local
+firebase-adminsdk*.json
+
+# macOS
+.DS_Store
